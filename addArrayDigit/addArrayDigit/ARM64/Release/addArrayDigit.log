@@ -1,0 +1,7 @@
+﻿  addDigit.cpp
+C:\Users\Kervens\Documents\Practics\addArrayDigit\addDigit.cpp(75,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Kervens\Documents\Practics\addArrayDigit\addDigit.cpp(109,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Kervens\Documents\Practics\addArrayDigit\addDigit.cpp(110,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Generating code
+  Finished generating code
+  addArrayDigit.vcxproj -> C:\Users\Kervens\Documents\Practics\addArrayDigit\ARM64\Release\addArrayDigit.exe

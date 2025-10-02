@@ -1,0 +1,7 @@
+﻿  addDigit.cpp
+C:\Users\Kervens\Documents\Practics\addArrayDigit\addDigit.cpp(28,26): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Kervens\Documents\Practics\addArrayDigit\addDigit.cpp(30,30): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Kervens\Documents\Practics\addArrayDigit\addDigit.cpp(46,26): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Kervens\Documents\Practics\addArrayDigit\addDigit.cpp(48,30): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Kervens\Documents\Practics\addArrayDigit\addDigit.cpp(57,1): warning C4717: 'get_second_array': recursive on all control paths, function will cause runtime stack overflow
+  addArrayDigit.vcxproj -> C:\Users\Kervens\Documents\Practics\addArrayDigit\ARM64\Debug\addArrayDigit.exe
